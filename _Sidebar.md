@@ -1,5 +1,5 @@
 # Foundational Components
-[[Resistors]]
-[[Capacitors]]
-[[Inductors]]
-[[Diodes]]
+- [[Resistors]]
+- [[Capacitors]]
+- [[Inductors]]
+- [[Diodes]]
