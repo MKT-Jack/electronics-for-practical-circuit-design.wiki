@@ -34,41 +34,40 @@ The primary focus of this training is to build up the knowledge, experience and 
 
 ### Subjects Covered
 1. **Foundational Components**
-	- [[Resistors]] 
-	- [[Capacitors]] 
-	- [[Inductors]] 
-	- [[Diodes]]
-	1. **Transistors**
-		- [[Bipolar Transistors]]
-		- [[Field-Effect Transistors]]
-	2. **Operational Amplifiers**
-		- [[Ideal Op-Amps]]
+    - [Resistors](Resistors.md)
+    - [Capacitors](Capacitors.md)
+    - [Inductors](Inductors.md)
+    - [Diodes](Diodes.md)
+    1. **Transistors**
+        - [Bipolar Transistors](Bipolar%20Transistors.md)
+        - [Field-Effect Transistors](Field-Effect%20Transistors.md)
+    2. **Operational Amplifiers**
+        - [Ideal Op-Amps](Ideal%20Op-Amps.md)
 2. **Precision Circuits**
 3. **Filters**
-	- Passive Filters
-	- Active Filters
+    - Passive Filters
+    - Active Filters
 4. **Digital Electronics**
-	- Digital Logic Devices
-	- Logic interfacing
-	- Digital Signal Isolation 
-		- Optocouplers
-		- Digital Isolators
-	- Serial Communications
-		- SPI
-		- I2C
-		- UART
-		- RS-485
+    - Digital Logic Devices
+    - Logic interfacing
+    - Digital Signal Isolation 
+        - Optocouplers
+        - Digital Isolators
+    - Serial Communications
+        - SPI
+        - I2C
+        - UART
+        - RS-485
 5. **Analog Digital Interfacing**
-	- Comparators
-	- Digital-to-Analog Converters
-	- Analog-to-Digital Converters
+    - Comparators
+    - Digital-to-Analog Converters
+    - Analog-to-Digital Converters
 6. **Power Conversion**
-	- Linear voltage regulation
-	- Switching Regulators
-		- Buck
-		- Boost
-		- Flyback
-		- Inverting Converter
-	- AC/DC Conversion 
-	- Voltage References
-	
+    - Linear voltage regulation
+    - Switching Regulators
+        - Buck
+        - Boost
+        - Flyback
+        - Inverting Converter
+    - AC/DC Conversion 
+    - Voltage References
