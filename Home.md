@@ -34,15 +34,15 @@ The primary focus of this training is to build up the knowledge, experience and 
 
 ### Subjects Covered
 1. **Foundational Components**
-    - [Resistors](Resistors.md)
-    - [Capacitors](Capacitors.md)
-    - [Inductors](Inductors.md)
-    - [Diodes](Diodes.md)
+    - [Resistors](Subjects\Foundational%20Components\Resistors.md)
+    - [Capacitors](Subjects\Foundational%20Components\Capacitors.md)
+    - [Inductors](Subjects\Foundational%20Components\Inductors.md)
+    - [Diodes](Subjects\Foundational%20Components\Diodes.md)
     1. **Transistors**
-        - [Bipolar Transistors](Bipolar%20Transistors.md)
-        - [Field-Effect Transistors](Field-Effect%20Transistors.md)
+        - [Bipolar Transistors](Subjects\Foundational%20Components\Transistors\Bipolar%20Transistors.md)
+        - [Field-Effect Transistors](Subjects\Foundational%20Components\Transistors\Field-Effect%20Transistors.md)
     2. **Operational Amplifiers**
-        - [Ideal Op-Amps](Ideal%20Op-Amps.md)
+        - [Ideal Op-Amps](Subjects\Foundational%20Components\Operational%20Amplifiers\Ideal%20Op-Amps.md)
 2. **Precision Circuits**
 3. **Filters**
     - Passive Filters
