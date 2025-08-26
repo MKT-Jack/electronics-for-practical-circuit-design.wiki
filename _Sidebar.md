@@ -3,5 +3,5 @@
 - [[Capacitors]]
 - [[Inductors]]
 - [[Diodes]]
-**Transistors**
+- **Transistors**
     - [[Bipolar Transistors]]
