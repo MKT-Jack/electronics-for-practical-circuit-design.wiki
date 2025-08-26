@@ -34,7 +34,7 @@ The primary focus of this training is to build up the knowledge, experience and 
 
 ### Subjects Covered
 1. **Foundational Components**
-    - [Resistors](Subjects\Foundational%20Components\Resistors.md)
+    - [[Resistors]]
     - [Capacitors](Subjects\Foundational%20Components\Capacitors.md)
     - [Inductors](Subjects\Foundational%20Components\Inductors.md)
     - [Diodes](Subjects\Foundational%20Components\Diodes.md)
